@@ -1,0 +1,17 @@
+LevelComplete{
+    - function.js-> levelComplete()
+    - game.js-> call levelcomplete() on line 1728
+}
+
+remove fullscreen{
+    - canvas.js-> toggle x and y position 491,492,510,511 buttonFullScreen
+}
+
+remove exit{
+    - canvas.js-> toggle x and y position 513,514 buttonExit
+}
+
+
+exitgame{
+    fucntion.js-> exitgame()
+}
